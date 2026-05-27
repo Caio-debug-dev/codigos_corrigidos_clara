@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background-color: #0f0f0f;
+  color: #e0e0e0;
+}
+
+/* Header igual ao inicio.html */
+.header {
+  background: linear-gradient(135deg, #2c0a3e 40%, #9f44d3 70%);
+  color: white;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.header a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Conteúdo principal */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.titulo-pagina {
+  font-size: 28px;
+  color: #c346e6;
+  border-bottom: 3px solid #9f44d3;
+  padding-bottom: 10px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.card-previsao {
+  background: #1a1a1a;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-left: 6px solid #c346e6;
+}
+
+.cidade {
+  font-size: 32px;
+  color: #e0b0ff;
+  margin-bottom: 10px;
+}
+
+.data {
+  color: #888;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.tempo-principal {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.temperatura {
+  font-size: 64px;
+  font-weight: bold;
+  color: white;
+}
+
+.descricao {
+  font-size: 22px;
+  color: #c346e6;
+}
+
+.sensacao {
+  color: #b0b0b0;
+  margin-top: 10px;
+}
+
+.detalhes {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+}
+
+.detalhe-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.detalhe-item span:first-child {
+  color: #888;
+}
+
+.detalhe-item span:last-child {
+  color: #e0b0ff;
+  font-weight: bold;
+}
+
+.proximos-dias {
+  background: #1a1a1a;
+  border-radius: 20px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.proximos-dias h3 {
+  color: #e0b0ff;
+  margin-bottom: 20px;
+  font-size: 22px;
+}
+
+.lista-dias {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.dia-card {
+  min-width: 140px;
+  background: #2c0a3e;
+  border-radius: 15px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.dia-card:hover {
+  transform: translateY(-5px);
+  background: #3a1552;
+}
+
+.dia-nome {
+  font-weight: bold;
+  color: #c346e6;
+  margin-bottom: 10px;
+}
+
+.dia-temp {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.dia-desc {
+  color: #b0b0b0;
+  font-size: 14px;
+}
+
+.alertas {
+  background: rgba(195, 70, 230, 0.1);
+  border: 2px solid #c346e6;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.alertas h3 {
+  color: #c346e6;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.alertas ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.alertas li {
+  padding: 8px 0;
+  border-bottom: 1px solid #333;
+  color: #e0b0ff;
+}
+
+.alertas li:last-child {
+  border-bottom: none;
+}
+
+footer {
+  background: #1a1a1a;
+  padding: 25px;
+  text-align: center;
+  color: #888;
+  border-top: 3px solid #9f44d3;
+  margin-top: 60px;
+}
+
+@media (max-width: 700px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .menu a {
+    margin: 0 10px;
+  }
+  .temperatura {
+    font-size: 48px;
+  }
+  .tempo-principal {
+    gap: 20px;
+  }
+}
